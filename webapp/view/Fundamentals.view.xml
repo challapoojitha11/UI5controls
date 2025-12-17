@@ -1,0 +1,14 @@
+<mvc:View controllerName="com.poojitha.project3.project3.controller.Fundamentals"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="My World">
+        <content>
+            <VBox>
+                <Text id="text1" text="poojitha" class="sapUiSmallMarginTop"/>
+                <Text id="text2" text="Final Year - Information technology Branch" class="sapUiSmallMarginTop"/>
+                <Text id="text3" text="I am passionate about SAP MM, web development, sap fiori." class="sapUiSmallMarginTop"/>
+            </VBox>
+    </content>
+    </Page>
+</mvc:View>
